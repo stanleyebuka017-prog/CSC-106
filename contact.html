@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Academic Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">My Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <span class="error-msg" id="nameError"></span>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" placeholder="student@example.com">
+                <span class="error-msg" id="emailError"></span>
+
+                <label for="phone">Phone Number:</label>
+                <input type="text" id="phone" placeholder="+234">
+                <span class="error-msg" id="phoneError"></span>
+
+                <label for="message">Message:</label>
+                <textarea id="message" rows="4" placeholder="Write your message here..."></textarea>
+                <span class="error-msg" id="msgError"></span>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Stanley Ebuka Odimegwu </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

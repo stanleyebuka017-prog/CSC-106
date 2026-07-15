@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Planner | Academic Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">My Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Academic Task Planner</h2>
+            <p>Manage your Academic activites and other assignments here:</p>
+            <div class="planner-box">
+                <input type="text" id="taskInput" placeholder="E.g., Finish Web Tech Project" aria-label="Task to add">
+                <button type="button" class="btn btn-primary" onclick="addTask()">Add Task</button>
+                <ul id="taskList">
+                    <!-- Tasks will appear here via JavaScript -->
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Stanley Ebuka Odimegwu </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
